@@ -27,6 +27,7 @@ One claim in one place, with the address of the evidence attached.
 | | |
 |---|---|
 | **[THE SYNAPSE](books/SYNAPSE.pdf)** | The book. 246 pages, 26 chapters in six parts, foreword by Sowmya Kandregula. Its thesis: the *predication* — a verb with its participants, its qualifications and its source — is the atomic unit of meaning, and both prose and operational rows can be compiled into one ledger of claims in third normal form. |
+| **[Knowledge Graph Design Patterns](patterns/README.md)** | Thirty patterns for knowledge graphs, in six volumes, with an interaction matrix, a casebook and implementation guides. |
 | **[This Architecture Is Yours](THIS_ARCHITECTURE_IS_YOURS.md)** | What is public domain, what is licensed, and why. |
 
 ## Status
