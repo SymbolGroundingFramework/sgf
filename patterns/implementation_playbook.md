@@ -1426,3 +1426,6 @@ A practical milestone is:
 > **For one high-value decision type, every issued Decision can rehydrate to its policy, authority, Finding, evidence, source basis, relevant times, projection contract, and transition receipts—and semantic CI blocks the known ways that chain can be broken.**
 
 That is the point where the system has moved from data integration to accountable semantic operation.
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*

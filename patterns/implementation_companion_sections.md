@@ -2155,3 +2155,6 @@ source
 ```
 
 Once that path is real, the catalog becomes not just a language for describing trustworthy knowledge systems, but a disciplined way to build them.
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*

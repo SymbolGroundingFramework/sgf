@@ -1,5 +1,7 @@
-# Pattern Card Library
-### Volume I — Claim Structure Patterns
+# Volume I — Claim Structure Patterns
+
+*Pattern Card Library — volume 1 of 6*
+
 
 ```text
 P-01 Canonical Synapse Card
@@ -12,6 +14,16 @@ P-07 Typed Beside Link
 ```
 
 ***
+
+## In this volume
+
+- [P-01 — Canonical Synapse Card](#p-01--canonical-synapse-card)
+- [P-02 — Role-Bound Participant](#p-02--role-bound-participant)
+- [P-03 — Source-Span Anchor](#p-03--source-span-anchor)
+- [P-04 — Nested Content](#p-04--nested-content)
+- [P-05 — Ordered Synapse Stream](#p-05--ordered-synapse-stream)
+- [P-06 — Recursive Synapse Group](#p-06--recursive-synapse-group)
+- [P-07 — Typed Beside Link](#p-07--typed-beside-link)
 
 ## P-01 — Canonical Synapse Card
 ### Give a Claim an Identity of Its Own
@@ -3221,3 +3233,6 @@ Enables:
   P-17 Finding Record
   P-27 Progressive Explanation Ladder
 ```
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*

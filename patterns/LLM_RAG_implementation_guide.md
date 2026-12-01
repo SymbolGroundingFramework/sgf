@@ -1720,3 +1720,6 @@ Rendered:
 ```
 
 > **The model may help the system speak. The canonical record, policy, authority, time, and contracts determine what it is entitled to say.**
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*

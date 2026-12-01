@@ -1544,3 +1544,6 @@ Guards.
 The system should grow only as its claims and consequences grow.
 
 > **Do not build a universal semantic monument. Build one complete, accountable path from source to answer—then extend that path without breaking its distinctions.**
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*

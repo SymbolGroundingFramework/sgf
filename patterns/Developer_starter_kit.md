@@ -2760,3 +2760,6 @@ The kit is successful when a developer can demonstrate all of the following loca
 ```
 
 > **The starter kit is not a complete product. It is proof that a small implementation can preserve the distinctions that matter before scale, automation, and AI make those distinctions expensive to recover.**
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*

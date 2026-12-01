@@ -159,3 +159,6 @@ nobody has watched fail is documentation, and the book should not ship thirty of
   of a result. **No card may use the past tense about a guard firing.**
 - **Do not coin laws to be quotable** — `chapter_method.md:67`.
 - **Do not smooth a collision** — give it a status in `book_catalog.md` §7 instead.
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*

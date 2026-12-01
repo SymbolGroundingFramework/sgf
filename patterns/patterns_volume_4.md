@@ -1,5 +1,7 @@
-# Pattern Card Library
-### Volume IV — Time and Lifecycle
+# Volume IV — Time and Lifecycle
+
+*Pattern Card Library — volume 4 of 6*
+
 
 This volume preserves the distinctions that disappear when a system treats “time” as one field and “change” as overwrite.
 
@@ -59,6 +61,13 @@ P-22 Transition Receipt
 ```
 
 ***
+
+## In this volume
+
+- [P-19 — Multi-Clock Time Anchor](#p-19--multi-clock-time-anchor)
+- [P-20 — Correction and Supersession Row](#p-20--correction-and-supersession-row)
+- [P-21 — Retraction, Deletion, and Redaction Split](#p-21--retraction-deletion-and-redaction-split)
+- [P-22 — Transition Receipt](#p-22--transition-receipt)
 
 ## P-19 — Multi-Clock Time Anchor
 ### Record Which “When” You Mean
@@ -2464,3 +2473,6 @@ Receipt 7:
 The result is an accountable timeline rather than a mutable current state.
 
 > **Time tells the system what was possible to know. Supersession tells it what changed. Lifecycle disposition tells it what remains active or visible. Receipts tell it how the change occurred.**
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*

@@ -41,6 +41,10 @@ Each card carries twenty sections: classification, one-line purpose, trigger, pr
 | [Implementation Companion Sections](implementation_companion_sections.md) | The complete companion set |
 | [LLM and RAG Implementation Guide](LLM_RAG_implementation_guide.md) | Using generative AI without losing semantic standing |
 
+## Reference material
+
+Two documents the patterns depend on, which exist nowhere public: the [closed-role and composition grammar](reference/roles-and-composition.md) and the [canonical-ID and microgloss grammar](reference/canonical-ids-and-microglosses.md). See [reference/](reference/README.md) for what each settles — and for why the UMS SQL schema is linked rather than copied.
+
 ## The patterns are not a checklist
 
 They form a dependency network: a source claim creates a need for source basis; source basis creates a need for identity and grounding; grounding and evidence create a need for uncertainty, authority, time and review. As the interaction matrix puts it:
@@ -50,3 +54,6 @@ They form a dependency network: a source claim creates a need for source basis; 
 ## Relationship to the book
 
 These are the operating detail behind *[THE SYNAPSE](../books/SYNAPSE.pdf)*'s appendix, **The Thirty Pattern Cards**. The book argues why the predication is the unit; these volumes show what a graph built on it has to preserve, pattern by pattern, with the queries and guards that prove each one is doing work.
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*

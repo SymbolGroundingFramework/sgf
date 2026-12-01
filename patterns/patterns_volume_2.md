@@ -1,5 +1,7 @@
-# Pattern Card Library
-### Volume II — Identity and Grounding
+# Volume II — Identity and Grounding
+
+*Pattern Card Library — volume 2 of 6*
+
 
 This volume supplies the next five implementation-grade cards in the thirty-pattern catalog. It governs the transition from **source forms**—names, identifiers, labels, terms, abbreviations, codes, and lexical expressions—to **controlled semantic references**.
 
@@ -41,6 +43,14 @@ P-12 Ontology Adoption Gate
 ```
 
 ***
+
+## In this volume
+
+- [P-08 — Canonical Identity and Alias](#p-08--canonical-identity-and-alias)
+- [P-09 — Candidate Entity Resolution](#p-09--candidate-entity-resolution)
+- [P-10 — Dictionary Grounding](#p-10--dictionary-grounding)
+- [P-11 — Semantic Profile](#p-11--semantic-profile)
+- [P-12 — Ontology Adoption Gate](#p-12--ontology-adoption-gate)
 
 ## P-08 — Canonical Identity and Alias
 ### Separate the Referent from Its Names
@@ -3166,3 +3176,6 @@ Whether an authorized Decision approves or denies a refund.
 ```
 
 > **Identity and grounding make a claim referable. They do not make it accepted, actionable, or publishable.**
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*

@@ -1,5 +1,7 @@
-# Pattern Card Library
-### Volume VI — Operation and Proof
+# Volume VI — Operation and Proof
+
+*Pattern Card Library — volume 6 of 6*
+
 
 This final volume makes the catalog operational. It addresses the question that remains after a team has designed claims, grounding, evidence, authority, time, and projections:
 
@@ -34,6 +36,12 @@ P-30 Semantic CI and Guard Battery
 > **The semantic architecture is not complete when it has a schema. It is complete when every consequential transition is forced through accountable structures and tested against the failures it is meant to prevent.**
 
 ***
+
+## In this volume
+
+- [P-28 — Canonical Semantic Store](#p-28--canonical-semantic-store)
+- [P-29 — Dual Compiler](#p-29--dual-compiler)
+- [P-30 — Semantic CI and Guard Battery](#p-30--semantic-ci-and-guard-battery)
 
 ## P-28 — Canonical Semantic Store
 ### Give Meaning One Accountable Home
@@ -2221,3 +2229,6 @@ Together, the library establishes a complete source-to-answer design language:
 ```
 
 The pattern catalog is now complete at its largest architectural scale: the **Full Pattern Card Library**.
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*

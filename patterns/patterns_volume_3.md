@@ -1,5 +1,7 @@
-# Pattern Card Library
-### Volume III — Evidence, Uncertainty, and Authority
+# Volume III — Evidence, Uncertainty, and Authority
+
+*Pattern Card Library — volume 3 of 6*
+
 
 This volume governs the transition from **what sources say** to **what the system may responsibly accept, act on, and explain**.
 
@@ -19,6 +21,15 @@ P-18 Decision Record
 > **A system becomes unsafe when it treats uncertainty as absence, evidence as conclusion, expertise as authority, or a conclusion as an action.**
 
 ***
+
+## In this volume
+
+- [P-13 — Candidate, Ghost, and Gap](#p-13--candidate-ghost-and-gap)
+- [P-14 — Evidence and Proof Trace](#p-14--evidence-and-proof-trace)
+- [P-15 — Conflict and Supersession](#p-15--conflict-and-supersession)
+- [P-16 — Authority Reference](#p-16--authority-reference)
+- [P-17 — Finding Record](#p-17--finding-record)
+- [P-18 — Decision Record](#p-18--decision-record)
 
 ## P-13 — Candidate, Ghost, and Gap
 ### Give Uncertainty a Place to Live
@@ -3437,3 +3448,6 @@ It should not say:
 unless the canonical Finding and permitted projection actually support that stronger language.
 
 > **Evidence supports. Authority accepts. Policy permits. A Decision acts.**
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*

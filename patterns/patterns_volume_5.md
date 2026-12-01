@@ -1,5 +1,7 @@
-# Pattern Card Library
-### Volume V — Projection and Explanation
+# Volume V — Projection and Explanation
+
+*Pattern Card Library — volume 5 of 6*
+
 
 This volume governs the transition from canonical semantic material to the views, graph edges, search results, APIs, reports, workflow payloads, model contexts, and explanations that people and systems actually consume.
 
@@ -34,6 +36,14 @@ P-27 Progressive Explanation Ladder
 ```
 
 ***
+
+## In this volume
+
+- [P-23 — Convenience Relation Projection](#p-23--convenience-relation-projection)
+- [P-24 — Projection Fidelity Contract](#p-24--projection-fidelity-contract)
+- [P-25 — ProjectionContract](#p-25--projectioncontract)
+- [P-26 — Qualified Rehydration](#p-26--qualified-rehydration)
+- [P-27 — Progressive Explanation Ladder](#p-27--progressive-explanation-ladder)
 
 ## P-23 — Convenience Relation Projection
 ### Materialize Useful Edges Without Replacing the Record
@@ -2940,3 +2950,6 @@ Decision D-11
 This is P-27, the **Progressive Explanation Ladder**.
 
 > **A good output is not merely readable. It is bounded, faithful, traceable, and proportionate to its audience.**
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*

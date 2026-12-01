@@ -1629,3 +1629,6 @@ What changed and why.
 ```
 
 That precision is the difference between a system that merely connects information and a system that can be trusted with consequences.
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*

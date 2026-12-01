@@ -1159,3 +1159,6 @@ I know where to go next:
 ```
 
 The next scale is the **full Pattern Card library**. Each card turns one pattern from a name and map location into an implementable, testable design decision.
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*

@@ -627,3 +627,6 @@ Guards without failing fixtures preserve intention but not proof.
 The patterns work because they preserve each other’s boundaries.
 
 > **A trustworthy system is not the one with the most metadata. It is the one in which every consequential answer can survive the questions its own architecture should ask of it.**
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*

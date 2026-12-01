@@ -1359,3 +1359,6 @@ Core Twelve:
   The memorable canonical patterns that preserve meaning
   from source expression to accountable output.
 ```
+---
+
+*Part of [Knowledge Graph Design Patterns](README.md).*
