@@ -26,8 +26,7 @@ One claim in one place, with the address of the evidence attached.
 
 | | |
 |---|---|
-| **[THE SYNAPSE](books/SYNAPSE.pdf)** | Volume 1 of the SGF book series. 246 pages, 26 chapters in six parts, plus an appendix. *A Predication-Centric Architecture for Knowledge Graphs.* |
-| **[The Synapse — an extraction](THE_SYNAPSE.md)** | ~1,700 words from an earlier draft of the book. The five-minute version of the core idea; it predates the 2026-11-21 revision. |
+| **[THE SYNAPSE](books/SYNAPSE.pdf)** | The book. 246 pages, 26 chapters in six parts, foreword by Sowmya Kandregula. Its thesis: the *predication* — a verb with its participants, its qualifications and its source — is the atomic unit of meaning, and both prose and operational rows can be compiled into one ledger of claims in third normal form. |
 | **[This Architecture Is Yours](THIS_ARCHITECTURE_IS_YOURS.md)** | What is public domain, what is licensed, and why. |
 
 ## Status
