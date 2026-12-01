@@ -175,4 +175,4 @@ The atom is a predication. The synapse is its encoding.
 
 ---
 
-*Extracted from **THE SYNAPSE**, Volume 1 of the Symbol Grounding Framework Book Series — chapters 6, 7 and 8. The full argument, with projections into property graphs, RDF, and the conformance ladder, is in the book.*
+*Derived from an earlier draft of **THE SYNAPSE**, Volume 1 of the Symbol Grounding Framework Book Series. The book was revised on 2026-11-21 and is now 246 pages; this extraction predates that revision and keeps the earlier draft's vocabulary — notably "eight dimensions", "the fold test" and the operator layer, which the current edition handles differently. The full argument is in the book.*

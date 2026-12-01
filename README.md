@@ -26,8 +26,8 @@ One claim in one place, with the address of the evidence attached.
 
 | | |
 |---|---|
-| **[THE SYNAPSE](books/SYNAPSE.pdf)** | Volume 1 of the SGF book series. 614 pages, 68 chapters, 13 parts, 11 appendices. *A Predication-Centric Architecture for Knowledge Graphs, Ontology, and Accountable AI.* |
-| **[The Synapse — an extraction](THE_SYNAPSE.md)** | ~1,700 words from chapters 6–8. Start here if you want the core idea in five minutes. |
+| **[THE SYNAPSE](books/SYNAPSE.pdf)** | Volume 1 of the SGF book series. 246 pages, 26 chapters in six parts, plus an appendix. *A Predication-Centric Architecture for Knowledge Graphs.* |
+| **[The Synapse — an extraction](THE_SYNAPSE.md)** | ~1,700 words from an earlier draft of the book. The five-minute version of the core idea; it predates the 2026-11-21 revision. |
 | **[This Architecture Is Yours](THIS_ARCHITECTURE_IS_YOURS.md)** | What is public domain, what is licensed, and why. |
 
 ## Status
